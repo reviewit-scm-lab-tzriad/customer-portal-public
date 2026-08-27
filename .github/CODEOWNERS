@@ -1,0 +1,4 @@
+# Synthetic REVIEWIT ownership model
+* @reviewit-scm-lab-tzriad/engineering
+/backend/ @reviewit-scm-lab-tzriad/backend
+/docs/ @reviewit-scm-lab-tzriad/orphaned-ops
